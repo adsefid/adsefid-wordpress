@@ -21,18 +21,18 @@
 		"i18n:build": "python3 bin/fa.py && msgfmt -c -o languages/adsefid-fa_IR.mo languages/adsefid-fa_IR.po && npx wp-env run cli -- wp i18n make-json wp-content/plugins/$(basename $PWD)/languages"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"@wordpress/env": "^12.3.0",
+		"@wordpress/env": "^12.4.1",
 		"@wordpress/scripts": "^37.3.0",
 		"typescript": "^6.0.3"
 	},
 	"dependencies": {
-		"@wordpress/api-fetch": "^8.3.0",
-		"@wordpress/components": "^45.1.0",
+		"@wordpress/api-fetch": "^8.4.1",
+		"@wordpress/components": "^45.2.1",
 		"@wordpress/compose": "^9.3.0",
-		"@wordpress/dataviews": "^22.2.0",
+		"@wordpress/dataviews": "^22.3.1",
 		"@wordpress/element": "^10.3.0",
 		"@wordpress/i18n": "^7.3.0"
 	}
