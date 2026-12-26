@@ -1,0 +1,8 @@
+.adsefid-otp:not(.adsefid-otp--bare) { max-width: 24rem; }
+.adsefid-otp label { display: block; margin-block-end: .25rem; font-weight: 600; }
+.adsefid-otp input[type="tel"], .adsefid-otp input[name="code"] { width: 100%; box-sizing: border-box; }
+.adsefid-otp input[name="code"] { letter-spacing: .4em; text-align: center; font-size: 1.25rem; }
+.adsefid-otp__error { color: #b32d2e; min-block-size: 1.25em; margin-block: .5rem; }
+.adsefid-otp__actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.adsefid-otp [hidden] { display: none !important; }
+.adsefid-otp--bare input[name="code"] { width: 12rem; max-width: 100%; }

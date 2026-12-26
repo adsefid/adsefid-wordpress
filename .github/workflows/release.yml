@@ -1,0 +1,54 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with:
+          php-version: '8.3'
+          tools: composer
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Verify version parity
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          header=$(sed -n 's/^ \* Version:[[:space:]]*\([^[:space:]]*\).*/\1/p' adsefid.php)
+          const_ver=$(sed -n "s/^const ADSEFID_VERSION = '\([^']*\)'.*/\1/p" adsefid.php)
+          stable=$(sed -n 's/^Stable tag:[[:space:]]*\([^[:space:]]*\).*/\1/p' readme.txt)
+          test "$tag" = "$header"
+          test "$tag" = "$const_ver"
+          test "$tag" = "$stable"
+          test "$tag" = "$(node -p "require('./package.json').version")"
+      - run: composer install --no-interaction --prefer-dist
+      - run: npm ci
+      - run: composer lint
+      - run: composer test
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: bash bin/package.sh
+      - uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
+        with:
+          name: Adsefid for WordPress ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: dist/adsefid.zip
+      - name: Deploy to WordPress.org
+        if: vars.WORDPRESS_ORG_DEPLOY == 'true'
+        uses: 10up/action-wordpress-plugin-deploy@54bd289b8525fd23a5c365ec369185f2966529c2 # stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: adsefid
+          BUILD_DIR: dist/adsefid
+          ASSETS_DIR: .wordpress-org

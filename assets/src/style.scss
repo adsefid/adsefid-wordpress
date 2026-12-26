@@ -1,0 +1,288 @@
+@use "../../node_modules/@wordpress/dataviews/build-style/style.css";
+
+// Native first: WordPress admin colours and core components. The only brand colour is the gold credit marker.
+$gold: #eab905;
+$delivered: var(--wp-admin-theme-color, #2271b1);
+$pending: #c3c4c7;
+$failed: #d63638;
+
+#adsefid-root {
+	max-inline-size: 1200px;
+	margin-block-start: 12px;
+}
+
+.adsefid-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-block-end: 16px;
+
+	h1 {
+		margin: 0;
+	}
+	&__actions {
+		display: flex;
+		gap: 8px;
+		align-items: center;
+	}
+}
+
+.adsefid-card {
+	margin-block-end: 16px;
+}
+
+// Controls use __nextHasNoMarginBottom, so the card body owns the spacing between them.
+.adsefid-card .components-card__body {
+	display: grid;
+	gap: 16px;
+}
+.adsefid-form {
+	max-inline-size: 720px;
+	padding-block-start: 16px;
+	display: grid;
+	gap: 0;
+}
+.adsefid-loading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.adsefid-metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	margin: 0 0 16px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+	border-radius: 2px;
+}
+
+.adsefid-metric {
+	padding: 16px 20px;
+	border-inline-end: 1px solid #f0f0f1;
+	dt {
+		color: #50575e;
+		margin: 0 0 4px;
+	}
+	dd {
+		margin: 0;
+		font-size: 28px;
+		line-height: 1.2;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+	}
+	small {
+		color: #50575e;
+	}
+	&--bad dd {
+		color: $failed;
+	}
+	&--credit dd {
+		box-shadow: inset 0 -6px 0 rgba($gold, 0.55);
+		display: inline-block;
+	}
+}
+
+.adsefid-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+	gap: 16px;
+	align-items: start;
+	@media (max-width: 960px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.adsefid-chart {
+	margin: 0;
+	svg {
+		inline-size: 100%;
+		block-size: auto;
+		display: block;
+	}
+	&__axis {
+		stroke: #dcdcde;
+	}
+	&__label {
+		font-size: 10px;
+		fill: #646970;
+	}
+	&__bar--delivered {
+		fill: $delivered;
+	}
+	&__bar--pending {
+		fill: $pending;
+	}
+	&__bar--failed {
+		fill: $failed;
+	}
+}
+
+.adsefid-legend {
+	display: flex;
+	gap: 16px;
+	margin-block-start: 8px;
+	color: #50575e;
+	&__item::before {
+		content: "";
+		display: inline-block;
+		inline-size: 10px;
+		block-size: 10px;
+		border-radius: 2px;
+		margin-inline-end: 6px;
+	}
+	&__item--delivered::before {
+		background: $delivered;
+	}
+	&__item--pending::before {
+		background: $pending;
+	}
+	&__item--failed::before {
+		background: $failed;
+	}
+}
+
+.adsefid-bars {
+	list-style: none;
+	margin: 0 0 16px;
+	padding: 0;
+	display: grid;
+	gap: 8px;
+	li {
+		display: grid;
+		grid-template-columns: 7.5em 1fr auto;
+		gap: 8px;
+		align-items: center;
+	}
+	&__track {
+		block-size: 6px;
+		background: #f0f0f1;
+		border-radius: 3px;
+		overflow: hidden;
+		span {
+			display: block;
+			block-size: 100%;
+			background: $delivered;
+		}
+	}
+}
+
+.adsefid-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	li {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 12px;
+		padding-block: 8px;
+		border-block-end: 1px solid #f0f0f1;
+		&:last-child {
+			border: 0;
+		}
+	}
+}
+
+.adsefid-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 2px;
+	font-size: 12px;
+	font-weight: 500;
+	background: #f0f0f1;
+	color: #1d2327;
+	&--delivered {
+		background: #edfaef;
+		color: #00450c;
+	}
+	&--failed {
+		background: #fcf0f1;
+		color: #8a1f1f;
+	}
+	&--sent {
+		background: #f0f6fc;
+		color: #043959;
+	}
+}
+
+.adsefid-checklist {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 8px;
+	li.is-done {
+		color: #50575e;
+	}
+	li > span {
+		display: inline-block;
+		inline-size: 1.4em;
+	}
+	li .components-button {
+		margin-inline-start: 8px;
+	}
+}
+
+.adsefid-editor {
+	display: grid;
+	gap: 16px;
+	margin-block-start: 16px;
+}
+.adsefid-chips {
+	border: 0;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.adsefid-audience {
+	padding-block: 8px;
+}
+// Table cells: one baseline, numbers line up, long text is cut with an ellipsis instead of wrapping.
+.adsefid-ellipsis {
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.adsefid-nowrap {
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+.dataviews-view-table {
+	th,
+	td {
+		vertical-align: middle;
+	}
+
+	.adsefid-badge {
+		white-space: nowrap;
+	}
+}
+.adsefid-empty {
+	text-align: center;
+	padding-block: 24px;
+}
+.adsefid-inbox.is-unread {
+	border-inline-start: 3px solid $gold;
+}
+.adsefid-inbox__meta {
+	color: #50575e;
+	margin-block-start: 0;
+}
+.adsefid-template {
+	white-space: pre-wrap;
+	margin-block-start: 0;
+}
+.adsefid-pager {
+	display: flex;
+	gap: 8px;
+}
+.adsefid-side .adsefid-card:last-child {
+	margin-block-end: 0;
+}

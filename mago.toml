@@ -1,0 +1,34 @@
+php-version = "8.2"
+
+[source]
+paths = ["src"]
+excludes = ["src/Modules/Otp/TwoFactorProvider.php", "src/Modules/Forms/GravityForms/AdsefidFeed.php", "src/Modules/Forms/Elementor/AdsefidAction.php"]
+
+[linter]
+integrations = ["wordpress"]
+
+# Rules that contradict WordPress Coding Standards (checked by PHPCS) or WordPress idioms.
+[linter.rules]
+array-style = { enabled = false }
+literal-named-argument = { enabled = false }
+no-isset = { enabled = false }
+no-shorthand-ternary = { enabled = false }
+yoda-conditions = { enabled = false }
+# Covered by PHPCS (WordPress.DB, WordPress.Security) or required by WordPress APIs ($wpdb, $_REQUEST on login screens).
+no-direct-db-query = { enabled = false }
+no-db-schema-change = { enabled = false }
+no-global = { enabled = false }
+no-request-variable = { enabled = false }
+no-unescaped-output = { enabled = false }
+no-insecure-comparison = { enabled = false }
+no-empty = { enabled = false }
+# Complexity metrics and taste rules.
+cyclomatic-complexity = { enabled = false }
+halstead = { enabled = false }
+kan-defect = { enabled = false }
+excessive-parameter-list = { enabled = false }
+too-many-methods = { enabled = false }
+no-else-clause = { enabled = false }
+no-boolean-flag-parameter = { enabled = false }
+prefer-early-continue = { enabled = false }
+prefer-first-class-callable = { enabled = false }

@@ -1,0 +1,14 @@
+{
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+	"files": { "includes": ["assets/src/**", "biome.json", "tsconfig.json"] },
+	"formatter": { "indentStyle": "tab", "lineWidth": 120 },
+	"javascript": { "formatter": { "quoteStyle": "single" } },
+	"linter": {
+		"rules": {
+			"preset": "recommended",
+			"a11y": { "preset": "recommended" },
+			"style": { "useNamingConvention": "off" }
+		}
+	},
+	"assist": { "actions": { "source": { "organizeImports": "on" } } }
+}

@@ -1,0 +1,1136 @@
+# Copyright (C) 2026 Adsefid
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Last-Translator: Adsefid\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-26 12:00+0000\n"
+"POT-Creation-Date: 2026-12-26T12:00:00+00:00\n"
+"Project-Id-Version: Adsefid: SMS & Messenger 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/adsefid\n"
+"X-Domain: adsefid\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: adsefid.php:3
+msgid "Adsefid: SMS & Messenger"
+msgstr "ادسفید: پیامک و پیام‌رسان"
+
+#. Plugin URI of the plugin
+#: adsefid.php:4
+msgid "https://github.com/adsefid/adsefid-wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: adsefid.php:5
+msgid "Send login codes, WooCommerce order updates and form alerts by SMS or through messengers. Track delivery in WordPress."
+msgstr "کد ورود، وضعیت سفارش‌های ووکامرس و اعلان‌های فرم را با پیامک یا از طریق پیام‌رسان‌ها بفرستید و وضعیت تحویل را در وردپرس ببینید."
+
+#. Author of the plugin
+#: adsefid.php:9
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:38
+#: src/Modules/Forms/Elementor/AdsefidAction.php:28
+#: src/Modules/Forms/Elementor/AdsefidAction.php:42
+#: src/Core/Admin/Admin.php:26
+#: build/index.js:2
+msgid "Adsefid"
+msgstr "ادسفید"
+
+#. Author URI of the plugin
+#: adsefid.php:10
+msgid "https://adsefid.com"
+msgstr ""
+
+#: adsefid.php:33
+msgid "Adsefid requires PHP 8.2 or later and WordPress 6.9 or later."
+msgstr "ادسفید به PHP نسخه ۸٫۲ یا بالاتر و وردپرس ۶٫۹ یا بالاتر نیاز دارد."
+
+#: src/Core/Abilities/Abilities.php:37
+msgid "Adsefid messaging"
+msgstr "پیام‌رسانی ادسفید"
+
+#: src/Core/Abilities/Abilities.php:38
+msgid "Send messages by SMS or Messenger and check delivery statistics."
+msgstr "با پیامک یا از طریق پیام‌رسان پیام بفرستید و آمار تحویل را ببینید."
+
+#: src/Core/Abilities/Abilities.php:54
+msgid "Send a message"
+msgstr "ارسال پیام"
+
+#: src/Core/Abilities/Abilities.php:55
+msgid "Uses the default sender to send one message to an Iranian mobile number by SMS or Messenger."
+msgstr "با فرستندهٔ پیش‌فرض یک پیام از طریق پیامک یا پیام‌رسان به شمارهٔ همراه ایرانی می‌فرستد."
+
+#: src/Core/Abilities/Abilities.php:89
+msgid "Get remaining credit"
+msgstr "دریافت اعتبار باقی‌مانده"
+
+#: src/Core/Abilities/Abilities.php:90
+msgid "Returns the remaining credit in your Adsefid account."
+msgstr "اعتبار باقی‌ماندهٔ حساب ادسفید را برمی‌گرداند."
+
+#: src/Core/Abilities/Abilities.php:104
+msgid "Get delivery statistics"
+msgstr "دریافت آمار تحویل"
+
+#: src/Core/Abilities/Abilities.php:105
+msgid "Shows how many messages were sent, delivered or failed in the last N days."
+msgstr "تعداد پیام‌های ارسالی، تحویل‌شده و ناموفق را در N روز گذشته نشان می‌دهد."
+
+#: src/Core/Abilities/Abilities.php:133
+msgid "Enter a valid Iranian mobile number."
+msgstr "شمارهٔ همراه معتبر ایران را وارد کنید."
+
+#: src/Core/Abilities/Abilities.php:140
+msgid "Choose a default sender in Adsefid settings."
+msgstr "در تنظیمات ادسفید، فرستندهٔ پیش‌فرض را انتخاب کنید."
+
+#: src/Core/Admin/Admin.php:18
+msgid "Dashboard"
+msgstr "داشبورد"
+
+#: src/Core/Admin/Admin.php:19
+#: build/index.js:2
+msgid "Messages"
+msgstr "پیام‌ها"
+
+#: src/Core/Admin/Admin.php:20
+#: build/index.js:2
+msgid "Send"
+msgstr "ارسال"
+
+#: src/Core/Admin/Admin.php:21
+#: build/index.js:2
+msgid "Inbox"
+msgstr "صندوق دریافت"
+
+#: src/Core/Admin/Admin.php:22
+#: build/index.js:181
+msgid "Templates"
+msgstr "قالب‌ها"
+
+#: src/Core/Admin/Admin.php:23
+#: build/index.js:11
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:34
+msgid "Adsefid messages"
+msgstr "پیام‌های ادسفید"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:95
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:87
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:72
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:100
+#: build/index.js:2
+msgid "Message"
+msgstr "پیام"
+
+#: build/index.js:1
+msgid "Date"
+msgstr "تاریخ"
+
+#: src/Core/Rest/RestApi.php:311
+#: build/index.js:181
+msgid "No valid mobile numbers found."
+msgstr "شمارهٔ همراه معتبری پیدا نشد."
+
+#: src/Core/Rest/RestApi.php:314
+msgid "Choose a sender, then write a message or select a template."
+msgstr "فرستنده را انتخاب کنید. سپس متن پیام را بنویسید یا قالبی انتخاب کنید."
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:48
+msgid "Adsefid alerts"
+msgstr "اعلان‌های ادسفید"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:49
+msgid "Put form field names in braces, as in {your-name}. For templates, enter one parameter per line, such as code={your-name}."
+msgstr "نام فیلد را داخل آکولاد بگذارید، مثل {your-name}. برای قالب‌ها هر پارامتر را در یک خط بنویسید، مثل code={your-name}."
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:51
+msgid "Notify the site admin"
+msgstr "اطلاع‌رسانی به مدیر سایت"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:51
+msgid "Admin mobile numbers (separate with commas)"
+msgstr "شماره‌های همراه مدیر را با ویرگول جدا کنید"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:52
+msgid "Notify the person who submitted the form"
+msgstr "اطلاع‌رسانی به فرستنده فرم"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:52
+msgid "Mobile number field"
+msgstr "فیلد شمارهٔ همراه"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:63
+msgid "Enabled"
+msgstr "فعال"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:88
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:67
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:88
+#: src/Modules/Forms/Elementor/AdsefidAction.php:49
+#: build/index.js:181
+msgid "Channel"
+msgstr "روش ارسال"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:70
+#: src/Modules/WooCommerce/OrderMetaBox.php:90
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:69
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:75
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:52
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:61
+#: src/Modules/Forms/Elementor/AdsefidAction.php:33
+#: src/Modules/Forms/Elementor/AdsefidAction.php:53
+#: build/index.js:2
+msgid "SMS"
+msgstr "پیامک"
+
+#: src/Core/Gateway/FakeGateway.php:44
+#: src/Modules/WooCommerce/OrderMetaBox.php:70
+#: src/Modules/WooCommerce/OrderMetaBox.php:91
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:70
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:80
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:56
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:61
+#: src/Modules/Forms/Elementor/AdsefidAction.php:33
+#: src/Modules/Forms/Elementor/AdsefidAction.php:54
+#: build/index.js:2
+msgid "Messengers"
+msgstr "پیام‌رسان‌ها"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:73
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:94
+#: src/Modules/Forms/Elementor/AdsefidAction.php:61
+msgid "Sender"
+msgstr "فرستنده"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:88
+msgid "Template (optional, overrides the message text)"
+msgstr "قالب (اختیاری، جای متن پیام را می‌گیرد)"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:90
+#: src/Modules/Forms/Elementor/AdsefidAction.php:86
+#: build/index.js:56
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:96
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:111
+#: src/Modules/Forms/Elementor/AdsefidAction.php:92
+msgid "Template parameters"
+msgstr "پارامترهای قالب"
+
+#: src/Modules/Forms/ContactForm7/ContactForm7Integration.php:97
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:122
+#: src/Modules/Forms/Elementor/AdsefidAction.php:108
+#: build/index.js:181
+msgid "Send by SMS if delivery via Messenger fails"
+msgstr "اگر ارسال از طریق پیام‌رسان ناموفق بود، پیامک ارسال شود"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:69
+msgid "Mobile number field ID"
+msgstr "شناسهٔ فیلد شمارهٔ همراه"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:76
+msgid "Message to the submitter"
+msgstr "پیام به فرستنده فرم"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:78
+msgid "Put field IDs in braces, as in {name}."
+msgstr "شناسهٔ فیلد را داخل آکولاد بگذارید، مثل {name}."
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:84
+msgid "Template (optional)"
+msgstr "قالب (اختیاری)"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:94
+msgid "One parameter per line, for example code={name}"
+msgstr "هر پارامتر را در یک خط بنویسید، مثل code={name}"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:100
+msgid "Also notify the site admin"
+msgstr "ارسال همین پیام برای مدیر سایت"
+
+#: src/Modules/Forms/Elementor/AdsefidAction.php:102
+msgid "Separate admin numbers with commas. Each number gets the same message."
+msgstr "شماره‌های مدیر را با ویرگول جدا کنید. همین پیام به همهٔ این شماره‌ها ارسال می‌شود."
+
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:76
+msgid "Name"
+msgstr "نام"
+
+#: src/Modules/Otp/OtpForm.php:48
+#: src/Modules/Otp/ProfileMobile.php:31
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:82
+msgid "Mobile number"
+msgstr "شمارهٔ همراه"
+
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:84
+msgid "Enter a mobile number or the merge tag for a form field."
+msgstr "شمارهٔ همراه یا برچسب ادغام فیلد فرم را وارد کنید."
+
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:106
+msgid "Template ID (optional)"
+msgstr "شناسه قالب (اختیاری)"
+
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:114
+msgid "One parameter per line, for example code={Name:1}"
+msgstr "هر پارامتر را در یک خط بنویسید، مثل code={Name:1}"
+
+#: src/Modules/Forms/GravityForms/AdsefidFeed.php:118
+msgid "Fallback"
+msgstr "روش جایگزین"
+
+#: src/Modules/Otp/LoginScreen.php:38
+msgid "Log in with your mobile number"
+msgstr "ورود با شمارهٔ همراه"
+
+#: src/Modules/Otp/LoginScreen.php:43
+msgid "Log in with a mobile number"
+msgstr "ورود با شمارهٔ همراه"
+
+#: src/Modules/Otp/LoginScreen.php:45
+msgid "Log in with a password"
+msgstr "ورود با گذرواژه"
+
+#: src/Modules/Otp/OtpError.php:16
+msgid "Enter a valid mobile number, such as 09120000000."
+msgstr "شمارهٔ همراه معتبر وارد کنید، مثل ۰۹۱۲۰۰۰۰۰۰۰."
+
+#: src/Modules/Otp/OtpError.php:17
+msgid "Wait one minute before requesting another code."
+msgstr "برای دریافت کد جدید یک دقیقه صبر کنید."
+
+#: src/Modules/Otp/OtpError.php:18
+msgid "Too many attempts. Try again later."
+msgstr "بیش از حد مجاز تلاش کرده‌اید. بعداً دوباره امتحان کنید."
+
+#: src/Modules/Otp/OtpError.php:19
+msgid "Mobile login is not set up on this site."
+msgstr "ورود با شمارهٔ همراه در این سایت تنظیم نشده است."
+
+#: src/Modules/Otp/OtpError.php:20
+msgid "We couldn’t send the code. Try again in a moment."
+msgstr "کد ارسال نشد. کمی بعد دوباره امتحان کنید."
+
+#: src/Modules/Otp/OtpError.php:21
+msgid "The code is incorrect or has expired."
+msgstr "کد اشتباه است یا مهلت استفاده از آن تمام شده است."
+
+#: src/Modules/Otp/OtpForm.php:26
+msgid "Sending…"
+msgstr "در حال ارسال…"
+
+#: src/Modules/Otp/OtpForm.php:27
+msgid "Checking…"
+msgstr "در حال بررسی…"
+
+#: src/Modules/Otp/TwoFactor.php:155
+#: src/Modules/Otp/OtpForm.php:28
+#: src/Modules/Otp/TwoFactorProvider.php:42
+msgid "Resend code"
+msgstr "ارسال دوبارهٔ کد"
+
+#. translators: %d: seconds until the code can be requested again
+#: src/Modules/Otp/OtpForm.php:30
+#, php-format
+msgid "Resend code in %d s"
+msgstr "ارسال دوبارهٔ کد تا %d ثانیهٔ دیگر"
+
+#: src/Modules/Otp/OtpForm.php:31
+msgid "Something went wrong. Try again."
+msgstr "مشکلی پیش آمد. دوباره امتحان کنید."
+
+#: src/Modules/Otp/OtpForm.php:42
+msgid "Verify"
+msgstr "تأیید"
+
+#: src/Modules/Otp/TwoFactor.php:154
+#: src/Modules/Otp/OtpForm.php:42
+#: src/Modules/Otp/TwoFactorProvider.php:39
+msgid "Log in"
+msgstr "ورود"
+
+#: src/Modules/Otp/TwoFactor.php:144
+#: src/Modules/Otp/TwoFactor.php:150
+#: src/Modules/Otp/OtpForm.php:53
+#: src/Modules/Otp/TwoFactorProvider.php:35
+msgid "Verification code"
+msgstr "کد تأیید"
+
+#: src/Modules/Otp/OtpForm.php:58
+msgid "Send code"
+msgstr "ارسال کد"
+
+#: src/Modules/Otp/OtpRoutes.php:96
+#: src/Modules/Otp/OtpRoutes.php:142
+msgid "Log in first."
+msgstr "ابتدا وارد شوید."
+
+#: src/Modules/Otp/ProfileMobile.php:34
+msgid "Mobile"
+msgstr "شمارهٔ همراه"
+
+#: src/Modules/Otp/ProfileMobile.php:39
+msgid "Verified"
+msgstr "تأییدشده"
+
+#: src/Modules/Otp/ProfileMobile.php:39
+msgid "Not verified"
+msgstr "تأییدنشده"
+
+#: src/Modules/Otp/ProfileMobile.php:41
+msgid "You can only log in with a verified number. Save your changes, then verify the number in your profile."
+msgstr "برای ورود باید شمارهٔ همراهتان را تأیید کنید. تغییرات را ذخیره کنید و سپس در شناسنامهٔ خودتان شماره را تأیید کنید."
+
+#: src/Modules/Otp/TwoFactor.php:148
+#: src/Modules/Otp/TwoFactorProvider.php:33
+msgid "We sent a verification code to your mobile number."
+msgstr "کد تأیید به شمارهٔ همراهتان ارسال شد."
+
+#: src/Modules/Otp/TwoFactorProvider.php:14
+msgctxt "Two Factor provider label"
+msgid "Mobile verification code (Adsefid)"
+msgstr "کد تأیید شمارهٔ همراه (ادسفید)"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:57
+msgid "We couldn’t send the message."
+msgstr "پیام ارسال نشد."
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:65
+msgid "No messages sent for this order yet."
+msgstr "هنوز پیامی برای این سفارش ارسال نشده است."
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:96
+msgid "Write a message to the customer. You can include {order_number} and {first_name}."
+msgstr "برای مشتری پیام بنویسید. می‌توانید از {order_number} و {first_name} استفاده کنید."
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:98
+#: build/index.js:181
+msgid "Send message"
+msgstr "ارسال پیام"
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:107
+msgid "Order not found."
+msgstr "سفارش پیدا نشد."
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:117
+msgid "This order has no valid mobile number."
+msgstr "شمارهٔ همراه معتبری برای این سفارش ثبت نشده است."
+
+#: src/Modules/WooCommerce/OrderMetaBox.php:120
+msgid "Write a message and set a default sender in Adsefid settings."
+msgstr "پیام را بنویسید و در تنظیمات ادسفید فرستنده پیش‌فرض را تعیین کنید."
+
+#. translators: %d: number of messages
+#: src/Modules/WooCommerce/StatusNotifications.php:67
+#, php-format
+msgid "Adsefid: %d message queued."
+msgid_plural "Adsefid: %d messages queued."
+msgstr[0] "ادسفید: %d پیام در صف ارسال قرار گرفت."
+
+
+#: blocks/mobile-login/block.json
+msgctxt "block title"
+msgid "Mobile login"
+msgstr "ورود با شمارهٔ همراه"
+
+#: blocks/mobile-login/block.json
+msgctxt "block description"
+msgid "Visitors can log in with a code sent to their mobile number."
+msgstr "بازدیدکنندگان با کدی که به شمارهٔ همراهشان ارسال می‌شود وارد سایت می‌شوند."
+
+#: build/index.js:1
+msgid "Loading…"
+msgstr "در حال بارگذاری…"
+
+#: build/index.js:1
+msgid "Try again"
+msgstr "تلاش دوباره"
+
+#: build/index.js:1
+msgid "Daily message counts by delivery status"
+msgstr "تعداد پیام‌های هر روز به تفکیک وضعیت تحویل"
+
+#. translators: 1: date, 2: delivered count, 3: pending count, 4: failed count
+#: build/index.js:2
+#, js-format
+msgid "%1$s: %2$s delivered, %3$s pending, %4$s failed"
+msgstr "تاریخ %1$s: %2$s تحویل‌شده، %3$s در انتظار، %4$s ناموفق"
+
+#: src/Core/Messaging/StatusGroup.php:32
+#: build/index.js:2
+msgid "Delivered"
+msgstr "تحویل‌شده"
+
+#: build/index.js:2
+msgid "Pending"
+msgstr "در انتظار"
+
+#: src/Core/Messaging/StatusGroup.php:33
+#: build/index.js:2
+msgid "Failed"
+msgstr "ناموفق"
+
+#: src/Core/Messaging/StatusGroup.php:30
+#: build/index.js:2
+msgid "Queued"
+msgstr "در صف"
+
+#: src/Core/Messaging/StatusGroup.php:31
+#: build/index.js:2
+msgid "Sent"
+msgstr "ارسال‌شده"
+
+#: build/index.js:2
+msgid "WooCommerce"
+msgstr "ووکامرس"
+
+#: build/index.js:2
+msgid "Login & OTP"
+msgstr "ورود و رمز یک‌بارمصرف"
+
+#: build/index.js:2
+msgid "Forms"
+msgstr "فرم‌ها"
+
+#: build/index.js:2
+msgid "Manual send"
+msgstr "ارسال دستی"
+
+#: build/index.js:2
+msgid "AI agent"
+msgstr "عامل هوش مصنوعی"
+
+#: build/index.js:2
+msgid "Other"
+msgstr "سایر"
+
+#: build/index.js:2
+msgid "Connect your Adsefid account"
+msgstr "حساب ادسفید خود را متصل کنید"
+
+#: build/index.js:2
+msgid "Choose a default sender"
+msgstr "یک فرستنده پیش‌فرض انتخاب کنید"
+
+#: build/index.js:2
+msgid "Choose how to track delivery"
+msgstr "روش پیگیری وضعیت تحویل را انتخاب کنید"
+
+#: build/index.js:2
+msgid "Turn on a module"
+msgstr "یک ماژول را فعال کنید"
+
+#: build/index.js:2
+msgid "Date range"
+msgstr "بازهٔ زمانی"
+
+#: build/index.js:2
+msgid "Development mode is on. No messages will be sent."
+msgstr "حالت توسعه فعال است. پیامی ارسال نمی‌شود."
+
+#. translators: %s: API URL
+#: build/index.js:2
+#, js-format
+msgid "Custom API address: %s"
+msgstr "نشانی سفارشی API: %s"
+
+#: build/index.js:2
+msgid "Finish setting up"
+msgstr "تکمیل راه‌اندازی"
+
+#: build/index.js:2
+msgid "Open settings"
+msgstr "باز کردن تنظیمات"
+
+#: build/index.js:2
+msgid "Delivery rate"
+msgstr "نرخ تحویل"
+
+#: build/index.js:2
+msgid "Based on messages with a final status"
+msgstr "بر اساس پیام‌هایی که وضعیتشان نهایی شده است"
+
+#: build/index.js:2
+msgid "Total cost"
+msgstr "هزینهٔ کل"
+
+#: build/index.js:2
+msgid "Remaining credit"
+msgstr "اعتبار باقی‌مانده"
+
+#: build/index.js:2
+msgid "Low credit"
+msgstr "اعتبار کم است"
+
+#: build/index.js:1
+msgid "Daily message count"
+msgstr "تعداد پیام‌ها در روز"
+
+#: build/index.js:2
+msgid "Messages by source"
+msgstr "تعداد پیام‌ها به تفکیک منبع"
+
+#: build/index.js:2
+msgid "Reasons for failed deliveries"
+msgstr "دلایل تحویل ناموفق"
+
+#: build/index.js:2
+msgid "No messages failed in this period."
+msgstr "در این بازه پیام ناموفقی ثبت نشده است."
+
+#: build/index.js:2
+msgid "Delivery tracking"
+msgstr "پیگیری وضعیت تحویل"
+
+#. translators: %s: relative time such as "2 hours ago"
+#: build/index.js:2
+#, js-format
+msgid "Last webhook received %s."
+msgstr "آخرین وب‌هوک %s دریافت شد."
+
+#: build/index.js:2
+msgid "Webhook tracking is on. No updates have arrived yet."
+msgstr "وب‌هوک فعال است. هنوز گزارشی از وضعیت تحویل نرسیده است."
+
+#: build/index.js:2
+msgid "Checking delivery status every 5 minutes."
+msgstr "وضعیت تحویل هر ۵ دقیقه بررسی می‌شود."
+
+#: build/index.js:2
+msgid "No messages in this period."
+msgstr "در این بازه پیامی ثبت نشده است."
+
+#: build/index.js:2
+msgid "Send a test message"
+msgstr "ارسال پیام آزمایشی"
+
+#. translators: %d: unread count
+#: build/index.js:2
+#, js-format
+msgid "Mark as read (%d)"
+msgstr "علامت‌گذاری به‌عنوان خوانده‌شده (%d)"
+
+#: build/index.js:2
+msgid "No replies yet. Replies to your line will appear here."
+msgstr "هنوز پاسخی نرسیده است. پیام‌های دریافتی این خط را اینجا می‌بینید."
+
+#: build/index.js:2
+msgid "Newer"
+msgstr "جدیدتر"
+
+#: build/index.js:2
+msgid "Older"
+msgstr "قدیمی‌تر"
+
+#. translators: %s: field label
+#: build/index.js:2
+msgid "To"
+msgstr "به"
+
+#: build/index.js:8
+msgid "fallback"
+msgstr "جایگزین"
+
+#: build/index.js:2
+msgid "Status"
+msgstr "وضعیت"
+
+#: build/index.js:43
+msgid "Source"
+msgstr "منبع"
+
+#: build/index.js:181
+msgid "Cost"
+msgstr "هزینه"
+
+#: build/index.js:181
+msgid "Search by mobile number or message text"
+msgstr "جست‌وجو در شماره‌ها و متن پیام‌ها"
+
+#: build/index.js:181
+msgid "Sending line"
+msgstr "خط ارسال"
+
+#: build/index.js:181
+msgid "Sender profile"
+msgstr "پروفایل فرستنده"
+
+#: build/index.js:181
+msgid "Choose…"
+msgstr "انتخاب…"
+
+#: build/index.js:2
+msgid "Content"
+msgstr "محتوا"
+
+#: build/index.js:181
+msgid "Free text"
+msgstr "متن آزاد"
+
+#: build/index.js:20
+msgid "Template"
+msgstr "قالب"
+
+#. translators: %s: template parameter name
+#: build/index.js:181
+#, js-format
+msgid "Value for “%s”"
+msgstr "مقدار «%s»"
+
+#. translators: %s: list of placeholders
+#: build/index.js:181
+#, js-format
+msgid "Available placeholders: %s"
+msgstr "متغیرهای قابل استفاده: %s"
+
+#. translators: %d: number of characters
+#: build/index.js:181
+#, js-format
+msgid "Character count: %d. Persian text uses Unicode."
+msgstr "تعداد نویسه‌ها: %d. متن فارسی با یونیکد محاسبه می‌شود."
+
+#: build/index.js:181
+msgid "Insert placeholder"
+msgstr "درج متغیر"
+
+#: build/index.js:181
+msgid "SMS fallback text"
+msgstr "متن پیامک جایگزین"
+
+#: build/index.js:181
+msgid "Mobile numbers"
+msgstr "شماره‌های همراه"
+
+#: build/index.js:181
+msgid "Separate numbers with commas, spaces or line breaks. You can use 0912… or +98912… and enter Persian digits."
+msgstr "شماره‌ها را با ویرگول، فاصله یا رفتن به خط بعد جدا کنید. می‌توانید شماره را با ۰۹۱۲ یا ‎+۹۸۹۱۲ شروع کنید و ارقام را فارسی بنویسید."
+
+#: build/index.js:181
+msgid "Also send to all users with this role"
+msgstr "برای همهٔ کاربران با این نقش هم ارسال شود"
+
+#: build/index.js:181
+msgid "Each user receives the message at the number in their profile."
+msgstr "پیام به شمارهٔ همراه ثبت‌شده در شناسنامهٔ هر کاربر ارسال می‌شود."
+
+#. translators: %d: number of messages
+#: build/index.js:181
+#, js-format
+msgid "Messages queued: %d. Track delivery in Messages."
+msgstr "تعداد پیام‌های در صف ارسال: %d. وضعیت تحویل را در بخش «پیام‌ها» ببینید."
+
+#: build/index.js:181
+msgid "General"
+msgstr "عمومی"
+
+#: build/index.js:181
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+#: build/index.js:181
+msgid "Save changes"
+msgstr "ذخیره تغییرات"
+
+#: build/index.js:181
+msgid "Account"
+msgstr "حساب"
+
+#: build/index.js:181
+msgid "API key"
+msgstr "کلید API"
+
+#: build/index.js:181
+msgid "Leave this field blank to keep your saved key."
+msgstr "برای حفظ کلید فعلی، این فیلد را خالی بگذارید."
+
+#: build/index.js:181
+msgid "Get your key from the Adsefid panel"
+msgstr "کلید خود را از پنل ادسفید بگیرید"
+
+#. translators: %s: account name
+#: build/index.js:181
+#, js-format
+msgid "Connected account: %s"
+msgstr "حساب متصل: %s"
+
+#: build/index.js:181
+msgid "Default senders"
+msgstr "فرستنده‌های پیش‌فرض"
+
+#: build/index.js:181
+msgid "SMS line"
+msgstr "خط پیامک"
+
+#: build/index.js:181
+msgid "Messenger profile"
+msgstr "پروفایل پیام‌رسان"
+
+#: build/index.js:181
+msgid "Manual sends and AI agents use these defaults. Choose a sender separately for each notification."
+msgstr "این فرستنده‌ها برای ارسال دستی و عامل‌های هوش مصنوعی هستند. فرستندهٔ هر اعلان را جداگانه انتخاب کنید."
+
+#: build/index.js:181
+msgid "How should Adsefid track delivery?"
+msgstr "ادسفید وضعیت تحویل را چطور پیگیری کند؟"
+
+#: build/index.js:181
+msgid "Check every 5 minutes"
+msgstr "بررسی هر ۵ دقیقه"
+
+#: build/index.js:181
+msgid "Webhook (instant updates, requires a publicly accessible site)"
+msgstr "وب‌هوک (گزارش آنی، نیاز به دسترسی عمومی به سایت)"
+
+#: build/index.js:181
+msgid "Webhook URL"
+msgstr "نشانی وب‌هوک"
+
+#: build/index.js:181
+msgid "Paste this URL into the Adsefid panel. Then copy the signing secret from the panel into the field below."
+msgstr "این نشانی را در پنل ادسفید وارد کنید. سپس کلید امضا را از پنل کپی کنید و در فیلد زیر بگذارید."
+
+#: build/index.js:181
+msgid "Copy URL"
+msgstr "کپی نشانی"
+
+#: build/index.js:181
+msgid "Webhook signing secret"
+msgstr "کلید امضای وب‌هوک"
+
+#: build/index.js:11
+msgid "Modules"
+msgstr "ماژول‌ها"
+
+#: build/index.js:181
+msgid "WooCommerce order messages"
+msgstr "پیام‌های سفارش ووکامرس"
+
+#: build/index.js:181
+msgid "Install and activate WooCommerce to send order messages."
+msgstr "برای ارسال پیام‌های سفارش، ووکامرس را نصب و فعال کنید."
+
+#: build/index.js:181
+msgid "Mobile login, OTP and 2FA"
+msgstr "ورود با شمارهٔ همراه، رمز یک‌بارمصرف و تأیید دومرحله‌ای"
+
+#: build/index.js:181
+msgid "Form alerts"
+msgstr "اعلان فرم‌ها"
+
+#: build/index.js:2
+msgid "Data"
+msgstr "داده‌ها"
+
+#: build/index.js:181
+msgid "Days to keep the message log"
+msgstr "مدت نگهداری گزارش پیام‌ها (روز)"
+
+#: build/index.js:181
+msgid "Delete all plugin data when I uninstall Adsefid"
+msgstr "با حذف افزونهٔ ادسفید، همهٔ داده‌های آن پاک شود"
+
+#: build/index.js:181
+msgid "WooCommerce is not active. Install and activate it to send order messages."
+msgstr "ووکامرس فعال نیست. برای ارسال پیام سفارش، آن را نصب و فعال کنید."
+
+#: build/index.js:181
+msgid "Shop admin mobile numbers"
+msgstr "شماره‌های همراه مدیر فروشگاه"
+
+#: build/index.js:181
+msgid "Separate numbers with commas. These numbers receive shop admin notifications."
+msgstr "شماره‌ها را با ویرگول جدا کنید. اعلان‌های مدیر فروشگاه به این شماره‌ها ارسال می‌شوند."
+
+#: build/index.js:181
+msgid "Choose which order statuses trigger a message. Customer messages go to the billing phone number."
+msgstr "مشخص کنید برای کدام وضعیت‌های سفارش پیام ارسال شود. پیام مشتری به شمارهٔ تلفن صورتحساب او ارسال می‌شود."
+
+#: build/index.js:181
+msgid "Message the customer"
+msgstr "پیام به مشتری"
+
+#: build/index.js:181
+msgid "Message the shop admin"
+msgstr "پیام به مدیر فروشگاه"
+
+#: build/index.js:181
+msgid "Login options"
+msgstr "گزینه‌های ورود"
+
+#: build/index.js:181
+msgid "Log in with a verification code"
+msgstr "ورود با کد تأیید"
+
+#: build/index.js:181
+msgid "Adds “Log in with your mobile number” to the WordPress login page and WooCommerce My Account. On other pages, use the [adsefid_login] shortcode or the Mobile login block."
+msgstr "گزینهٔ «ورود با شمارهٔ همراه» را به صفحهٔ ورود وردپرس و «حساب کاربری من» در ووکامرس اضافه می‌کند. در صفحه‌های دیگر از کد کوتاه [adsefid_login] یا بلوک «ورود با شمارهٔ همراه» استفاده کنید."
+
+#: build/index.js:181
+msgid "Create accounts for new mobile numbers"
+msgstr "ساخت حساب کاربری برای شماره‌های جدید"
+
+#: build/index.js:181
+msgid "If the number isn’t linked to an account, Adsefid creates one after the visitor verifies the code."
+msgstr "اگر شماره به حسابی وصل نباشد، ادسفید پس از تأیید کد برای بازدیدکننده حساب می‌سازد."
+
+#: build/index.js:181
+msgid "Two-factor authentication with a code after the password"
+msgstr "تأیید دومرحله‌ای با کد پس از وارد کردن گذرواژه"
+
+#: build/index.js:181
+msgid "Adds mobile verification codes to the Two Factor plugin."
+msgstr "گزینهٔ دریافت کد تأیید با شمارهٔ همراه را به افزونهٔ Two Factor اضافه می‌کند."
+
+#: build/index.js:181
+msgid "Only users with a verified mobile number need a code."
+msgstr "فقط کاربرانی که شمارهٔ همراهشان را تأیید کرده‌اند باید کد وارد کنند."
+
+#: build/index.js:181
+msgid "Verification message"
+msgstr "پیام حاوی کد تأیید"
+
+#: build/index.js:181
+msgid "Send verification codes"
+msgstr "ارسال کد تأیید"
+
+#: build/index.js:181
+msgid "Choose a template with a “code” parameter. Set its value to {code}. Mobile operators often block codes sent as free text."
+msgstr "قالبی انتخاب کنید که پارامتر «code» داشته باشد. مقدار آن را روی {code} بگذارید. اپراتورها اغلب پیام‌های حاوی کد را که بدون قالب ارسال می‌شوند مسدود می‌کنند."
+
+#: build/index.js:181
+msgid "Codes sent as free text may not arrive. Choose a template."
+msgstr "اگر کد را بدون قالب بفرستید، ممکن است به گیرنده نرسد. یک قالب انتخاب کنید."
+
+#: build/index.js:181
+msgid "Open the form and select the Adsefid tab."
+msgstr "فرم را باز کنید و زبانهٔ «ادسفید» را انتخاب کنید."
+
+#: build/index.js:181
+msgid "In Form Settings, select Adsefid and add a feed."
+msgstr "در تنظیمات فرم، «ادسفید» را انتخاب کنید و یک فید بسازید."
+
+#: build/index.js:181
+msgid "In the form widget, add “Adsefid” to Actions After Submit."
+msgstr "در ابزارک فرم، «ادسفید» را به «اقدامات پس از ارسال» اضافه کنید."
+
+#: build/index.js:181
+msgid "Form plugins"
+msgstr "افزونه‌های فرم‌ساز"
+
+#: build/index.js:181
+msgid "To notify the admin and the person who submitted the form, set up alerts in your form plugin."
+msgstr "برای ارسال پیام به مدیر و فرستندهٔ فرم، اعلان‌های هر فرم را در افزونهٔ فرم‌ساز تنظیم کنید."
+
+#: build/index.js:181
+msgid "Not installed"
+msgstr "نصب نشده"
+
+#: build/index.js:181
+msgid "Ready"
+msgstr "آماده"
+
+#: build/index.js:181
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: build/index.js:181
+msgid "Copy ID"
+msgstr "کپی شناسه"
+
+#: build/index.js:181
+msgid "Refresh"
+msgstr "تازه‌سازی"
+
+#: build/index.js:181
+msgid "Use approved templates for more reliable delivery of login codes and order updates. Create templates in the Adsefid panel."
+msgstr "برای ارسال مطمئن‌تر کدهای ورود و پیام‌های سفارش از قالب‌های تأییدشده استفاده کنید. قالب‌ها را در پنل ادسفید بسازید."
+
+#: build/index.js:181
+msgid "No templates yet."
+msgstr "هنوز قالبی وجود ندارد."
+
+#: build/index.js:181
+msgid "Parameters"
+msgstr "پارامترها"
+
+#: build/index.js:2
+msgid "API address"
+msgstr "نشانی API"
+
+#: build/index.js:181
+msgid "ADSEFID_API_BASE_URL in wp-config.php sets this address."
+msgstr "مقدار ADSEFID_API_BASE_URL در فایل wp-config.php این نشانی را تعیین می‌کند."
+
+#: build/index.js:181
+msgid "Leave blank to use the default address. Only change it to test a staging service."
+msgstr "برای استفاده از نشانی پیش‌فرض، این فیلد را خالی بگذارید. فقط برای اتصال به سرویس آزمایشی آن را تغییر دهید."
+
+#. translators: %s: error message
+#: src/Plugin.php:112
+#, php-format
+msgid "Sending is paused. Check your Adsefid gateway settings: %s"
+msgstr "ارسال پیام متوقف شده است. تنظیمات درگاه ادسفید را بررسی کنید: %s"
+
+#: src/Core/Database/Schema.php:33
+msgid "Adsefid couldn’t create its database tables. Check database permissions and reload the page."
+msgstr "ادسفید نتوانست جدول‌های پایگاه داده را بسازد. دسترسی‌های پایگاه داده را بررسی کنید و صفحه را دوباره بارگذاری کنید."
+
+#. translators: %s: comma-separated script handles
+#: src/Core/Admin/Admin.php:57
+#, php-format
+msgid "The Adsefid admin page couldn’t load. These WordPress scripts are missing: %s"
+msgstr "صفحهٔ مدیریت ادسفید باز نشد. این اسکریپت‌های وردپرس در دسترس نیستند: %s"
+
+#: src/Core/Rest/RestApi.php:172
+msgid "Enter a valid https:// address without a query string (?) or fragment (#)."
+msgstr "نشانی معتبر API را با https:// وارد کنید. بخش پرس‌وجو (?) و شناسهٔ بخش (#) را حذف کنید."
+
+#: src/Core/Rest/RestApi.php:184
+msgid "To change the API address, enter your API key again or clear the saved key first."
+msgstr "برای تغییر نشانی API، کلید را دوباره وارد کنید یا ابتدا کلید ذخیره‌شده را پاک کنید."
+
+#: src/Core/Rest/RestApi.php:197
+msgid "Enter the signing secret before enabling webhooks."
+msgstr "پیش از فعال کردن وب‌هوک، کلید امضا را وارد کنید."
+
+#: src/Modules/Otp/OtpRoutes.php:82
+#: src/Modules/Otp/OtpRoutes.php:131
+msgid "Invalid purpose for this code request."
+msgstr "هدف درخواست کد معتبر نیست."
+
+#: src/Modules/Otp/OtpRoutes.php:87
+#: src/Modules/Otp/OtpRoutes.php:136
+msgid "Mobile login is disabled on this site."
+msgstr "ورود با شمارهٔ همراه در این سایت غیرفعال است."
+
+#: src/Modules/Otp/OtpRoutes.php:101
+#: src/Modules/Otp/OtpRoutes.php:154
+#: src/Modules/Otp/OtpRoutes.php:217
+msgid "Another account already uses this verified mobile number."
+msgstr "این شمارهٔ همراه قبلاً برای حساب دیگری تأیید شده است."
+
+#: src/Modules/Otp/OtpRoutes.php:171
+msgid "When two-factor authentication is on, administrators must log in with a password."
+msgstr "وقتی تأیید دومرحله‌ای فعال است، مدیران باید با گذرواژه وارد شوند."
+
+#: src/Modules/Otp/OtpRoutes.php:211
+msgid "We couldn’t create an account for this mobile number."
+msgstr "برای این شمارهٔ همراه حسابی ساخته نشد."
+
+#: src/Modules/Otp/OtpForm.php:61
+msgid "Change number"
+msgstr "تغییر شماره"
+
+#: src/Modules/Otp/TwoFactor.php:116
+msgid "A new verification code was sent."
+msgstr "کد تأیید جدید ارسال شد."
+
+#: build/index.js:2
+#, js-format
+msgid "%s days"
+msgstr "%s روز"
+
+#: build/index.js:2
+msgid "credits"
+msgstr "اعتبار"
+
+#: build/index.js:2
+msgid "Enter the webhook signing secret to receive delivery updates."
+msgstr "برای دریافت گزارش تحویل، کلید امضای وب‌هوک را وارد کنید."
+
+#: build/index.js:2
+msgid "Connect your account to check delivery status."
+msgstr "برای بررسی وضعیت تحویل، حساب خود را متصل کنید."
+
+#: build/index.js:2
+#, js-format
+msgid "Checking delivery status every 5 minutes. Last check: %s."
+msgstr "وضعیت تحویل هر ۵ دقیقه بررسی می‌شود. آخرین بررسی: %s."
+
+#: build/index.js:181
+msgid "Copied"
+msgstr "کپی شد"
+
+#: build/index.js:181
+msgid "Saving changes will remove the API key."
+msgstr "با ذخیرهٔ تغییرات، کلید API پاک می‌شود."
+
+#: build/index.js:181
+msgid "Clear key"
+msgstr "پاک کردن کلید"
+
+#: build/index.js:181
+msgid "Saving changes will remove the webhook signing secret."
+msgstr "با ذخیرهٔ تغییرات، کلید امضای وب‌هوک پاک می‌شود."
+
+#: build/index.js:181
+msgid "Clear secret"
+msgstr "پاک کردن کلید امضا"
+
+#: build/index.js:181
+#, js-format
+msgid "Found %2$d recipients. Send this message to the first %1$d only?"
+msgstr "تعداد گیرندگان: %2$d. پیام فقط برای %1$d نفر اول ارسال شود؟"
+
+#: build/index.js:181
+#, js-format
+msgid "Send this message? Recipients: %d"
+msgstr "این پیام برای %d نفر ارسال شود؟"
+
+#: build/index.js:181
+#, js-format
+msgid "Recipient limit reached. Messages queued: %d. Track delivery in Messages."
+msgstr "تعداد گیرندگان به سقف مجاز رسید. %d پیام در صف ارسال قرار گرفت. وضعیت تحویل را در بخش «پیام‌ها» ببینید."
+
+#: build/index.js:181
+msgid "This template hasn’t been approved yet. The message may not go through."
+msgstr "این قالب هنوز تأیید نشده است و ممکن است پیام به گیرنده نرسد."
+
+#: build/index.js:181
+msgid "Choose a default SMS line in General settings to use SMS fallback."
+msgstr "برای ارسال پیامک جایگزین، در تنظیمات «عمومی» خط پیش‌فرض پیامک را انتخاب کنید."
+
+#: build/index.js:181
+msgid "Enter the text to send by SMS if Messenger fails."
+msgstr "متن پیامک جایگزین را وارد کنید."
+
+#: src/Core/Gateway/UnconfiguredGateway.php:31
+msgid "Add your Adsefid API key in Settings first."
+msgstr "ابتدا کلید API ادسفید را در بخش «تنظیمات» وارد کنید."
+
+#: src/Core/Abilities/Abilities.php:62
+msgid "Iranian mobile number, for example 09120000000."
+msgstr "شمارهٔ همراه ایران، مثل ۰۹۱۲۰۰۰۰۰۰۰."
+
+#: src/Core/Gateway/FakeGateway.php:30
+msgid "Test account"
+msgstr "حساب آزمایشی"
+
+#: src/Core/Gateway/FakeGateway.php:36
+msgid "Test line"
+msgstr "خط آزمایشی"
+
+#: src/Core/Gateway/FakeGateway.php:43
+msgid "Test profile"
+msgstr "پروفایل آزمایشی"
+
+#. translators: %s: verification code placeholder
+#: src/Core/Gateway/FakeGateway.php:51
+#, php-format
+msgid "Your verification code is %s."
+msgstr "کد تأیید شما %s است."
+
+#. translators: 1: order number placeholder, 2: order status placeholder
+#: src/Core/Gateway/FakeGateway.php:58
+#, php-format
+msgid "Order %1$s status: %2$s"
+msgstr "وضعیت سفارش %1$s: %2$s"

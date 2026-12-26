@@ -1,0 +1,85 @@
+{
+    "name": "adsefid/adsefid-wordpress",
+    "description": "Send SMS and Messenger messages from WordPress with Adsefid: WooCommerce notifications, OTP login, form alerts and a delivery dashboard.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/adsefid/adsefid-wordpress",
+    "require": {
+        "php": "^8.2",
+        "adsefid/sdk": "^1.2",
+        "nyholm/psr7": "^1.8",
+        "woocommerce/action-scheduler": "^4"
+    },
+    "require-dev": {
+        "brianhenryie/strauss": "^0.32",
+        "carthage-software/mago": "^1.66",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "php-stubs/woocommerce-stubs": "^11.3",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Adsefid\\WP\\": "src/"
+        },
+        "classmap": [
+            "vendor-prefixed/"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Adsefid\\WP\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "strauss": {
+            "target_directory": "vendor-prefixed",
+            "namespace_prefix": "Adsefid\\WP\\Vendor\\",
+            "classmap_prefix": "Adsefid_WP_Vendor_",
+            "packages": [
+                "adsefid/sdk",
+                "nyholm/psr7",
+                "psr/http-client",
+                "psr/http-factory",
+                "psr/http-message"
+            ],
+            "delete_vendor_packages": true,
+            "exclude_from_copy": {
+                "packages": [
+                    "php-http/discovery"
+                ]
+            }
+        }
+    },
+    "scripts": {
+        "prefix": [
+            "strauss",
+            "@composer dump-autoload"
+        ],
+        "post-install-cmd": [
+            "@prefix"
+        ],
+        "post-update-cmd": [
+            "@prefix"
+        ],
+        "lint": [
+            "phpcs",
+            "phpstan analyse --memory-limit=1G",
+            "mago lint"
+        ],
+        "fix": "phpcbf",
+        "test": "phpunit --testsuite unit"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.2.0"
+        }
+    }
+}

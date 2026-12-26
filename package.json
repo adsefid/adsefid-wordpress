@@ -1,0 +1,39 @@
+{
+	"name": "adsefid-wordpress",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Adsefid: SMS & Messenger for WordPress",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build --webpack-src-dir=assets/src --output-path=build",
+		"start": "wp-scripts start --webpack-src-dir=assets/src --output-path=build",
+		"lint": "biome check assets/src",
+		"typecheck": "tsc --noEmit",
+		"format": "biome check --write assets/src",
+		"env": "wp-env",
+		"env:start": "wp-env start",
+		"env:stop": "wp-env stop",
+		"env:reset": "wp-env reset all",
+		"env:destroy": "wp-env destroy",
+		"i18n:pot": "npx wp-env run cli -- wp i18n make-pot wp-content/plugins/$(basename $PWD) wp-content/plugins/$(basename $PWD)/languages/adsefid.pot --slug=adsefid --exclude=vendor,vendor-prefixed,node_modules,tests,dist,assets,bin --merge=wp-content/plugins/$(basename $PWD)/languages/adsefid.pot",
+		"plugin-zip": "bash bin/package.sh",
+		"smoke": "bash bin/smoke.sh",
+		"i18n:build": "python3 bin/fa.py && msgfmt -c -o languages/adsefid-fa_IR.mo languages/adsefid-fa_IR.po && npx wp-env run cli -- wp i18n make-json wp-content/plugins/$(basename $PWD)/languages"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@types/react": "^19.3.4",
+		"@types/react-dom": "^19.3.0",
+		"@wordpress/env": "^12.3.0",
+		"@wordpress/scripts": "^37.3.0",
+		"typescript": "^6.0.3"
+	},
+	"dependencies": {
+		"@wordpress/api-fetch": "^8.3.0",
+		"@wordpress/components": "^45.1.0",
+		"@wordpress/compose": "^9.3.0",
+		"@wordpress/dataviews": "^22.2.0",
+		"@wordpress/element": "^10.3.0",
+		"@wordpress/i18n": "^7.3.0"
+	}
+}
